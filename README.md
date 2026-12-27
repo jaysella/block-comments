@@ -4,7 +4,7 @@ This is a [Next.js](https://nextjs.org/) project.
 
 Run the development server:
 
-Requires Node 24 and pnpm 12.
+Requires Node 26 and pnpm 12.
 
 ```bash
 nvm use
